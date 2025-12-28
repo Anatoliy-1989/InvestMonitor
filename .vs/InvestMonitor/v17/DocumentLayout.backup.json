@@ -1,0 +1,778 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor.api.tbank\\handlers\\instrumentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|solutionrelative:investmonitor.api.tbank\\handlers\\instrumentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1A4BF1-FD28-4997-A69E-880746DB5C54}|Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.repository.entityframework\\entityframeworkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1A4BF1-FD28-4997-A69E-880746DB5C54}|Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj|solutionrelative:invest.repository.entityframework\\entityframeworkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62C01B9-9ECF-48F6-B88A-0F008E813E07}|Invest.Data\\Invest.Data.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.data\\extentions\\mathextentions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C62C01B9-9ECF-48F6-B88A-0F008E813E07}|Invest.Data\\Invest.Data.csproj|solutionrelative:invest.data\\extentions\\mathextentions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.repository.contracts\\models\\getperiodresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|solutionrelative:invest.repository.contracts\\models\\getperiodresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.repository.contracts\\models\\addperiodrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|solutionrelative:invest.repository.contracts\\models\\addperiodrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.repository.contracts\\models\\instrumentprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|solutionrelative:invest.repository.contracts\\models\\instrumentprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62C01B9-9ECF-48F6-B88A-0F008E813E07}|Invest.Data\\Invest.Data.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.data\\models\\analyticmodels\\investdatapoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C62C01B9-9ECF-48F6-B88A-0F008E813E07}|Invest.Data\\Invest.Data.csproj|solutionrelative:invest.data\\models\\analyticmodels\\investdatapoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor.api.tbank\\handlers\\investpointshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|solutionrelative:investmonitor.api.tbank\\handlers\\investpointshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62C01B9-9ECF-48F6-B88A-0F008E813E07}|Invest.Data\\Invest.Data.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.data\\models\\trademodels\\daterange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C62C01B9-9ECF-48F6-B88A-0F008E813E07}|Invest.Data\\Invest.Data.csproj|solutionrelative:invest.data\\models\\trademodels\\daterange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.repository.contracts\\models\\currencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|solutionrelative:invest.repository.contracts\\models\\currencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1A4BF1-FD28-4997-A69E-880746DB5C54}|Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.repository.entityframework\\data\\investldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1A4BF1-FD28-4997-A69E-880746DB5C54}|Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj|solutionrelative:invest.repository.entityframework\\data\\investldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.repository.contracts\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|solutionrelative:invest.repository.contracts\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62C01B9-9ECF-48F6-B88A-0F008E813E07}|Invest.Data\\Invest.Data.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.data\\models\\trademodels\\investshare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C62C01B9-9ECF-48F6-B88A-0F008E813E07}|Invest.Data\\Invest.Data.csproj|solutionrelative:invest.data\\models\\trademodels\\investshare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1A4BF1-FD28-4997-A69E-880746DB5C54}|Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.repository.entityframework\\data\\instrumentdaterange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1A4BF1-FD28-4997-A69E-880746DB5C54}|Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj|solutionrelative:invest.repository.entityframework\\data\\instrumentdaterange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.repository.contracts\\models\\investinstrument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|solutionrelative:invest.repository.contracts\\models\\investinstrument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.repository.contracts\\invest.repository.contracts.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|solutionrelative:invest.repository.contracts\\invest.repository.contracts.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62C01B9-9ECF-48F6-B88A-0F008E813E07}|Invest.Data\\Invest.Data.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.data\\models\\trademodels\\investaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C62C01B9-9ECF-48F6-B88A-0F008E813E07}|Invest.Data\\Invest.Data.csproj|solutionrelative:invest.data\\models\\trademodels\\investaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor.api.tbank\\tbankdataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|solutionrelative:investmonitor.api.tbank\\tbankdataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D0ADF4-A4DF-4810-B3DC-2885A9D1B6B2}|InvestMonitor.Api.Contracts\\InvestMonitor.Api.Contracts.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor.api.contracts\\idataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48D0ADF4-A4DF-4810-B3DC-2885A9D1B6B2}|InvestMonitor.Api.Contracts\\InvestMonitor.Api.Contracts.csproj|solutionrelative:investmonitor.api.contracts\\idataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|solutionrelative:investmonitor\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|solutionrelative:investmonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor\\dependencyinjection\\dbcontextoptionsfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|solutionrelative:investmonitor\\dependencyinjection\\dbcontextoptionsfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|solutionrelative:investmonitor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor\\dependencyinjection\\dependencyinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|solutionrelative:investmonitor\\dependencyinjection\\dependencyinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor\\dependencyinjection\\serviceprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|solutionrelative:investmonitor\\dependencyinjection\\serviceprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1A4BF1-FD28-4997-A69E-880746DB5C54}|Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.repository.entityframework\\migrations\\20251217152045_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1A4BF1-FD28-4997-A69E-880746DB5C54}|Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj|solutionrelative:invest.repository.entityframework\\migrations\\20251217152045_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor\\investmonitor.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|solutionrelative:investmonitor\\investmonitor.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1A4BF1-FD28-4997-A69E-880746DB5C54}|Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.repository.entityframework\\invest.repository.entityframework.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{7B1A4BF1-FD28-4997-A69E-880746DB5C54}|Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj|solutionrelative:invest.repository.entityframework\\invest.repository.entityframework.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor\\investmonitor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|solutionrelative:investmonitor\\investmonitor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor.api.tbank\\handlers\\accountshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|solutionrelative:investmonitor.api.tbank\\handlers\\accountshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor.api.tbank\\utils\\requesthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|solutionrelative:investmonitor.api.tbank\\utils\\requesthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.repository.contracts\\invest.repository.contracts.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{AE695653-2EF7-4C59-834D-A50942FF132B}|Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj|solutionrelative:invest.repository.contracts\\invest.repository.contracts.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor.api.tbank\\investmonitor.api.tbank.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|solutionrelative:investmonitor.api.tbank\\investmonitor.api.tbank.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11B7059-903F-44A7-AC71-31FEEA0392EC}|Invest.Strategies\\Invest.Strategies.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.strategies\\strategies\\fallstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11B7059-903F-44A7-AC71-31FEEA0392EC}|Invest.Strategies\\Invest.Strategies.csproj|solutionrelative:invest.strategies\\strategies\\fallstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor.api.tbank\\instruments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|solutionrelative:investmonitor.api.tbank\\instruments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor\\controls\\investchart.movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|solutionrelative:investmonitor\\controls\\investchart.movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor\\controls\\investchart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|solutionrelative:investmonitor\\controls\\investchart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11B7059-903F-44A7-AC71-31FEEA0392EC}|Invest.Strategies\\Invest.Strategies.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.strategies\\strategies\\hillstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11B7059-903F-44A7-AC71-31FEEA0392EC}|Invest.Strategies\\Invest.Strategies.csproj|solutionrelative:invest.strategies\\strategies\\hillstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62C01B9-9ECF-48F6-B88A-0F008E813E07}|Invest.Data\\Invest.Data.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.data\\models\\analyticmodels\\investline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C62C01B9-9ECF-48F6-B88A-0F008E813E07}|Invest.Data\\Invest.Data.csproj|solutionrelative:invest.data\\models\\analyticmodels\\investline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11B7059-903F-44A7-AC71-31FEEA0392EC}|Invest.Strategies\\Invest.Strategies.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\invest.strategies\\contracts\\istrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11B7059-903F-44A7-AC71-31FEEA0392EC}|Invest.Strategies\\Invest.Strategies.csproj|solutionrelative:invest.strategies\\contracts\\istrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor.api.tbank\\handlers\\tradeoperationshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40275B15-E287-4188-97A8-297FD56C99D0}|InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj|solutionrelative:investmonitor.api.tbank\\handlers\\tradeoperationshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor\\extentions\\mathextentions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|solutionrelative:investmonitor\\extentions\\mathextentions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor\\controls\\investchart.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|solutionrelative:investmonitor\\controls\\investchart.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|c:\\users\\tolan\\source\\repos\\investmonitor\\investmonitor\\main.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06E02151-C34B-4D8A-917F-E935F2FD9162}|InvestMonitor\\InvestMonitor.csproj|solutionrelative:investmonitor\\main.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Postgresql\\Data\\InvestlDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Invest.Repository.Postgresql\\Data\\InvestlDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Postgresql\\PostgreSqlRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Invest.Repository.Postgresql\\PostgreSqlRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Postgresql\\Invest.Repository.EntityFramework.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Invest.Repository.Postgresql\\Invest.Repository.EntityFramework.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Main.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Main.cs",
+              "RelativeDocumentMoniker": "InvestMonitor\\Main.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Main.cs",
+              "RelativeToolTip": "InvestMonitor\\Main.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAAIwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T17:21:39.554Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FallStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Strategies\\Strategies\\FallStrategy.cs",
+              "RelativeDocumentMoniker": "Invest.Strategies\\Strategies\\FallStrategy.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Strategies\\Strategies\\FallStrategy.cs",
+              "RelativeToolTip": "Invest.Strategies\\Strategies\\FallStrategy.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAMBkwG4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T21:05:23.177Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DependencyInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\DependencyInjection\\DependencyInitializer.cs",
+              "RelativeDocumentMoniker": "InvestMonitor\\DependencyInjection\\DependencyInitializer.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\DependencyInjection\\DependencyInitializer.cs",
+              "RelativeToolTip": "InvestMonitor\\DependencyInjection\\DependencyInitializer.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:06:59.21Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EntityFrameworkRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.EntityFramework\\EntityFrameworkRepository.cs",
+              "RelativeDocumentMoniker": "Invest.Repository.EntityFramework\\EntityFrameworkRepository.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.EntityFramework\\EntityFrameworkRepository.cs",
+              "RelativeToolTip": "Invest.Repository.EntityFramework\\EntityFrameworkRepository.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAmwIcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:07:51.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InvestDataPoint.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Data\\Models\\AnalyticModels\\InvestDataPoint.cs",
+              "RelativeDocumentMoniker": "Invest.Data\\Models\\AnalyticModels\\InvestDataPoint.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Data\\Models\\AnalyticModels\\InvestDataPoint.cs",
+              "RelativeToolTip": "Invest.Data\\Models\\AnalyticModels\\InvestDataPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T15:32:09.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InstrumentPrice.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Models\\InstrumentPrice.cs",
+              "RelativeDocumentMoniker": "Invest.Repository.Contracts\\Models\\InstrumentPrice.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Models\\InstrumentPrice.cs",
+              "RelativeToolTip": "Invest.Repository.Contracts\\Models\\InstrumentPrice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T01:11:57.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetPeriodResponse.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Models\\GetPeriodResponse.cs",
+              "RelativeDocumentMoniker": "Invest.Repository.Contracts\\Models\\GetPeriodResponse.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Models\\GetPeriodResponse.cs",
+              "RelativeToolTip": "Invest.Repository.Contracts\\Models\\GetPeriodResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T12:38:56.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InstrumentsHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\Handlers\\InstrumentsHandler.cs",
+              "RelativeDocumentMoniker": "InvestMonitor.Api.TBank\\Handlers\\InstrumentsHandler.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\Handlers\\InstrumentsHandler.cs",
+              "RelativeToolTip": "InvestMonitor.Api.TBank\\Handlers\\InstrumentsHandler.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAD4vxYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:16:19.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MathExtentions.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Data\\Extentions\\MathExtentions.cs",
+              "RelativeDocumentMoniker": "Invest.Data\\Extentions\\MathExtentions.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Data\\Extentions\\MathExtentions.cs",
+              "RelativeToolTip": "Invest.Data\\Extentions\\MathExtentions.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAIA2wDUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T17:45:24.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddPeriodRequest.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Models\\AddPeriodRequest.cs",
+              "RelativeDocumentMoniker": "Invest.Repository.Contracts\\Models\\AddPeriodRequest.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Models\\AddPeriodRequest.cs",
+              "RelativeToolTip": "Invest.Repository.Contracts\\Models\\AddPeriodRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T12:58:04.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InvestPointsHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\Handlers\\InvestPointsHandler.cs",
+              "RelativeDocumentMoniker": "InvestMonitor.Api.TBank\\Handlers\\InvestPointsHandler.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\Handlers\\InvestPointsHandler.cs",
+              "RelativeToolTip": "InvestMonitor.Api.TBank\\Handlers\\InvestPointsHandler.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAAwG8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:05:27.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DateRange.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Data\\Models\\TradeModels\\DateRange.cs",
+              "RelativeDocumentMoniker": "Invest.Data\\Models\\TradeModels\\DateRange.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Data\\Models\\TradeModels\\DateRange.cs",
+              "RelativeToolTip": "Invest.Data\\Models\\TradeModels\\DateRange.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T17:47:23.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Currencies.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Models\\Currencies.cs",
+              "RelativeDocumentMoniker": "Invest.Repository.Contracts\\Models\\Currencies.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Models\\Currencies.cs",
+              "RelativeToolTip": "Invest.Repository.Contracts\\Models\\Currencies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T01:12:46.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InvestlDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.EntityFramework\\Data\\InvestlDbContext.cs",
+              "RelativeDocumentMoniker": "Invest.Repository.EntityFramework\\Data\\InvestlDbContext.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.EntityFramework\\Data\\InvestlDbContext.cs",
+              "RelativeToolTip": "Invest.Repository.EntityFramework\\Data\\InvestlDbContext.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAWwDUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:58:29.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\IRepository.cs",
+              "RelativeDocumentMoniker": "Invest.Repository.Contracts\\IRepository.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\IRepository.cs",
+              "RelativeToolTip": "Invest.Repository.Contracts\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T11:24:48.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InvestShare.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Data\\Models\\TradeModels\\InvestShare.cs",
+              "RelativeDocumentMoniker": "Invest.Data\\Models\\TradeModels\\InvestShare.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Data\\Models\\TradeModels\\InvestShare.cs",
+              "RelativeToolTip": "Invest.Data\\Models\\TradeModels\\InvestShare.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:02:51.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InstrumentDateRange.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.EntityFramework\\Data\\InstrumentDateRange.cs",
+              "RelativeDocumentMoniker": "Invest.Repository.EntityFramework\\Data\\InstrumentDateRange.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.EntityFramework\\Data\\InstrumentDateRange.cs",
+              "RelativeToolTip": "Invest.Repository.EntityFramework\\Data\\InstrumentDateRange.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:28:37.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "InvestInstrument.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Models\\InvestInstrument.cs",
+              "RelativeDocumentMoniker": "Invest.Repository.Contracts\\Models\\InvestInstrument.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Models\\InvestInstrument.cs",
+              "RelativeToolTip": "Invest.Repository.Contracts\\Models\\InvestInstrument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T01:12:18.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Invest.Repository.Contracts.csproj",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj",
+              "RelativeDocumentMoniker": "Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj",
+              "RelativeToolTip": "Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-27T01:11:02.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InvestAccount.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Data\\Models\\TradeModels\\InvestAccount.cs",
+              "RelativeDocumentMoniker": "Invest.Data\\Models\\TradeModels\\InvestAccount.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Data\\Models\\TradeModels\\InvestAccount.cs",
+              "RelativeToolTip": "Invest.Data\\Models\\TradeModels\\InvestAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:08:02.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TBankDataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\TBankDataProvider.cs",
+              "RelativeDocumentMoniker": "InvestMonitor.Api.TBank\\TBankDataProvider.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\TBankDataProvider.cs",
+              "RelativeToolTip": "InvestMonitor.Api.TBank\\TBankDataProvider.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAvwCYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T17:13:28.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IDataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.Contracts\\IDataProvider.cs",
+              "RelativeDocumentMoniker": "InvestMonitor.Api.Contracts\\IDataProvider.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.Contracts\\IDataProvider.cs",
+              "RelativeToolTip": "InvestMonitor.Api.Contracts\\IDataProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:17:47.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Program.cs",
+              "RelativeDocumentMoniker": "InvestMonitor\\Program.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Program.cs",
+              "RelativeToolTip": "InvestMonitor\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:04:10.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ServiceProvider.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\DependencyInjection\\ServiceProvider.cs",
+              "RelativeDocumentMoniker": "InvestMonitor\\DependencyInjection\\ServiceProvider.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\DependencyInjection\\ServiceProvider.cs",
+              "RelativeToolTip": "InvestMonitor\\DependencyInjection\\ServiceProvider.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:19:10.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\appsettings.json",
+              "RelativeDocumentMoniker": "InvestMonitor\\appsettings.json",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\appsettings.json",
+              "RelativeToolTip": "InvestMonitor\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-17T15:12:04.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DbContextOptionsFactory.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\DependencyInjection\\DbContextOptionsFactory.cs",
+              "RelativeDocumentMoniker": "InvestMonitor\\DependencyInjection\\DbContextOptionsFactory.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\DependencyInjection\\DbContextOptionsFactory.cs",
+              "RelativeToolTip": "InvestMonitor\\DependencyInjection\\DbContextOptionsFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:04:24.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20251217152045_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.EntityFramework\\Migrations\\20251217152045_Initial.cs",
+              "RelativeDocumentMoniker": "Invest.Repository.EntityFramework\\Migrations\\20251217152045_Initial.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.EntityFramework\\Migrations\\20251217152045_Initial.cs",
+              "RelativeToolTip": "Invest.Repository.EntityFramework\\Migrations\\20251217152045_Initial.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:20:45.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Invest.Repository.EntityFramework",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj",
+              "RelativeDocumentMoniker": "Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj",
+              "RelativeToolTip": "Invest.Repository.EntityFramework\\Invest.Repository.EntityFramework.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-17T14:57:03.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "InvestMonitor.csproj",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\InvestMonitor.csproj",
+              "RelativeDocumentMoniker": "InvestMonitor\\InvestMonitor.csproj",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\InvestMonitor.csproj",
+              "RelativeToolTip": "InvestMonitor\\InvestMonitor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-17T14:54:25.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "InvestlDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Postgresql\\Data\\InvestlDbContext.cs",
+              "RelativeDocumentMoniker": "Invest.Repository.Postgresql\\Data\\InvestlDbContext.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Postgresql\\Data\\InvestlDbContext.cs",
+              "RelativeToolTip": "Invest.Repository.Postgresql\\Data\\InvestlDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:09:25.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "InvestMonitor",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\InvestMonitor.csproj",
+              "RelativeDocumentMoniker": "InvestMonitor\\InvestMonitor.csproj",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\InvestMonitor.csproj",
+              "RelativeToolTip": "InvestMonitor\\InvestMonitor.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-04T21:40:33.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "PostgreSqlRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Postgresql\\PostgreSqlRepository.cs",
+              "RelativeDocumentMoniker": "Invest.Repository.Postgresql\\PostgreSqlRepository.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Postgresql\\PostgreSqlRepository.cs",
+              "RelativeToolTip": "Invest.Repository.Postgresql\\PostgreSqlRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:14:22.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AccountsHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\Handlers\\AccountsHandler.cs",
+              "RelativeDocumentMoniker": "InvestMonitor.Api.TBank\\Handlers\\AccountsHandler.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\Handlers\\AccountsHandler.cs",
+              "RelativeToolTip": "InvestMonitor.Api.TBank\\Handlers\\AccountsHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:12:01.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Invest.Repository.Contracts",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj",
+              "RelativeDocumentMoniker": "Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj",
+              "RelativeToolTip": "Invest.Repository.Contracts\\Invest.Repository.Contracts.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T12:22:07.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RequestHelper.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\Utils\\RequestHelper.cs",
+              "RelativeDocumentMoniker": "InvestMonitor.Api.TBank\\Utils\\RequestHelper.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\Utils\\RequestHelper.cs",
+              "RelativeToolTip": "InvestMonitor.Api.TBank\\Utils\\RequestHelper.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAUwC4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T11:51:45.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Invest.Repository.EntityFramework.csproj",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Postgresql\\Invest.Repository.EntityFramework.csproj",
+              "RelativeDocumentMoniker": "Invest.Repository.Postgresql\\Invest.Repository.EntityFramework.csproj",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Repository.Postgresql\\Invest.Repository.EntityFramework.csproj",
+              "RelativeToolTip": "Invest.Repository.Postgresql\\Invest.Repository.EntityFramework.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T12:22:14.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "InvestChart.Movement.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Controls\\InvestChart.Movement.cs",
+              "RelativeDocumentMoniker": "InvestMonitor\\Controls\\InvestChart.Movement.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Controls\\InvestChart.Movement.cs",
+              "RelativeToolTip": "InvestMonitor\\Controls\\InvestChart.Movement.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAgwL4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T11:31:30.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Instruments.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\Instruments.cs",
+              "RelativeDocumentMoniker": "InvestMonitor.Api.TBank\\Instruments.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\Instruments.cs",
+              "RelativeToolTip": "InvestMonitor.Api.TBank\\Instruments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:39:19.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "InvestMonitor.Api.TBank",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj",
+              "RelativeDocumentMoniker": "InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj",
+              "RelativeToolTip": "InvestMonitor.Api.TBank\\InvestMonitor.Api.TBank.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-04T17:13:32.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "InvestChart.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Controls\\InvestChart.cs",
+              "RelativeDocumentMoniker": "InvestMonitor\\Controls\\InvestChart.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Controls\\InvestChart.cs",
+              "RelativeToolTip": "InvestMonitor\\Controls\\InvestChart.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAUwB8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T11:31:28.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "HillStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Strategies\\Strategies\\HillStrategy.cs",
+              "RelativeDocumentMoniker": "Invest.Strategies\\Strategies\\HillStrategy.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Strategies\\Strategies\\HillStrategy.cs",
+              "RelativeToolTip": "Invest.Strategies\\Strategies\\HillStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:00:02.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "InvestLine.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Data\\Models\\AnalyticModels\\InvestLine.cs",
+              "RelativeDocumentMoniker": "Invest.Data\\Models\\AnalyticModels\\InvestLine.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Data\\Models\\AnalyticModels\\InvestLine.cs",
+              "RelativeToolTip": "Invest.Data\\Models\\AnalyticModels\\InvestLine.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T18:58:59.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Strategies\\Contracts\\IStrategy.cs",
+              "RelativeDocumentMoniker": "Invest.Strategies\\Contracts\\IStrategy.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\Invest.Strategies\\Contracts\\IStrategy.cs",
+              "RelativeToolTip": "Invest.Strategies\\Contracts\\IStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T15:16:12.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "TradeOperationsHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\Handlers\\TradeOperationsHandler.cs",
+              "RelativeDocumentMoniker": "InvestMonitor.Api.TBank\\Handlers\\TradeOperationsHandler.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor.Api.TBank\\Handlers\\TradeOperationsHandler.cs",
+              "RelativeToolTip": "InvestMonitor.Api.TBank\\Handlers\\TradeOperationsHandler.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAEwBYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:51:31.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "MathExtentions.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Extentions\\MathExtentions.cs",
+              "RelativeDocumentMoniker": "InvestMonitor\\Extentions\\MathExtentions.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Extentions\\MathExtentions.cs",
+              "RelativeToolTip": "InvestMonitor\\Extentions\\MathExtentions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T17:26:21.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Main.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Main.Designer.cs",
+              "RelativeDocumentMoniker": "InvestMonitor\\Main.Designer.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Main.Designer.cs",
+              "RelativeToolTip": "InvestMonitor\\Main.Designer.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T05:46:38.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "InvestChart.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Controls\\InvestChart.Designer.cs",
+              "RelativeDocumentMoniker": "InvestMonitor\\Controls\\InvestChart.Designer.cs",
+              "ToolTip": "C:\\Users\\tolan\\source\\repos\\InvestMonitor\\InvestMonitor\\Controls\\InvestChart.Designer.cs",
+              "RelativeToolTip": "InvestMonitor\\Controls\\InvestChart.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:12:28.648Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

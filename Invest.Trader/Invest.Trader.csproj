@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Invest.Data\Invest.Data.csproj" />
+    <ProjectReference Include="..\Invest.Strategies\Invest.Strategies.csproj" />
+    <ProjectReference Include="..\InvestMonitor.Api.Contracts\InvestMonitor.Api.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>

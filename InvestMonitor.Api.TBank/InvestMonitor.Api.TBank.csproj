@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.VisualStudio.Threading" Version="17.14.15" />
+    <PackageReference Include="Tinkoff.InvestApi" Version="0.6.17" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Invest.Data\Invest.Data.csproj" />
+    <ProjectReference Include="..\Invest.Repository.Contracts\Invest.Repository.Contracts.csproj" />
+    <ProjectReference Include="..\InvestMonitor.Api.Contracts\InvestMonitor.Api.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>

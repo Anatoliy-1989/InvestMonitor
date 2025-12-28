@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="appsettings.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Autofac.Extensions.DependencyInjection" Version="10.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.22">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.1" />
+    <PackageReference Include="WinForms.DataVisualization" Version="1.10.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Invest.Data\Invest.Data.csproj" />
+    <ProjectReference Include="..\Invest.Repository.Contracts\Invest.Repository.Contracts.csproj" />
+    <ProjectReference Include="..\Invest.Repository.EntityFramework\Invest.Repository.EntityFramework.csproj" />
+    <ProjectReference Include="..\Invest.Strategies\Invest.Strategies.csproj" />
+    <ProjectReference Include="..\InvestMonitor.Api.Contracts\InvestMonitor.Api.Contracts.csproj" />
+    <ProjectReference Include="..\InvestMonitor.Api.TBank\InvestMonitor.Api.TBank.csproj" />
+  </ItemGroup>
+
+</Project>
